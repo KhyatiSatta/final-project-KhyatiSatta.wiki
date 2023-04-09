@@ -51,7 +51,7 @@ We plan to use Raspberry Pi 3b+ as our Hardware Platform for this project. We pl
 
 Yocto Repository will be hosted at [MMDK](Link)
 
-Application code will be hosted in a repository at [NT](Link)
+Application code will be hosted in a repository at [Nihal Thirunakarasu](https://github.com/nihalthirunakarasu/final-project-NihalThirunakarasu)
 
 Kernel modules will be hosted at [Khyati Satta](https://github.com/KhyatiSatta/final-project-KhyatiSatta)
 
