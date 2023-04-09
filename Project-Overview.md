@@ -49,7 +49,7 @@ We plan to use Raspberry Pi 3b+ as our Hardware Platform for this project. We pl
 
 ## Source Code Organization
 
-Yocto Repository will be hosted at [MMDK](Link)
+Yocto Repository will be hosted at [MaanasMDK](https://github.com/cu-ecen-aeld/final-project-MaanasMDK)
 
 Application code will be hosted in a repository at [Nihal Thirunakarasu](https://github.com/nihalthirunakarasu/final-project-NihalThirunakarasu)
 
