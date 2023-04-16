@@ -46,6 +46,7 @@ We plan to use Raspberry Pi 3b+ as our Hardware Platform for this project. We pl
 ## Shared Material
 
 [GStreamer](https://github.com/cu-ecen-aeld/final-project-ajsanthosh14/wiki/Project-Overview)
+[Camera driver](https://github.com/cu-ecen-aeld/final-project-GautamaGandhi)
 
 ## Source Code Organization
 
