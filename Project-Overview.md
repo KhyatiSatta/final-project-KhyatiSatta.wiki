@@ -32,6 +32,8 @@ We plan to use Raspberry Pi 3b+ as our Hardware Platform for this project. We pl
 
 [MQTT](https://mqtt.org/)
 
+[GPIO](https://embetronicx.com/tutorials/linux/device-drivers/gpio-driver-basic-using-raspberry-pi/)
+
 ## Previously Discussed Content
 1. Custom Linux image build using Yocto.
 2. Socket Programming
