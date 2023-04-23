@@ -32,7 +32,7 @@ We plan to use Raspberry Pi 3b+ as our Hardware Platform for this project. We pl
 
 [MQTT](https://mqtt.org/)
 
-[GPIO](https://embetronicx.com/tutorials/linux/device-drivers/gpio-driver-basic-using-raspberry-pi/)
+[GPIO](https://github.com/Embetronicx/Tutorials/tree/master/Linux/Device_Driver/GPIO-in-Linux-Device-Driver)
 
 ## Previously Discussed Content
 1. Custom Linux image build using Yocto.
