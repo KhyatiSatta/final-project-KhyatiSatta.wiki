@@ -44,6 +44,7 @@ We plan to use Raspberry Pi 3b+ as our Hardware Platform for this project. We pl
 2. Gstreamer
 3. Interfacing LED using GPIO.
 4. Interfacing Camera module.
+5. MQTT protocol using mosquitto.
 
 ## Shared Material
 
@@ -59,6 +60,8 @@ Application code will be hosted in a repository at [Nihal Thirunakarasu](https:/
 
 Kernel modules will be hosted at [Khyati Satta](https://github.com/cu-ecen-aeld/final-project-KhyatiSatta)
 
+GPIO Driver will be hosted at [GPIO_Driver](https://github.com/MaanasMDK/RPI_GPIO_Driver)
+
 ## Group Overview
 
 ### Team project members:
@@ -70,12 +73,13 @@ Khyati Satta (Email : khsa3466@colorado.edu)
 Maanas Makam Dileep Kumar (Email : mama9908@colorado.edu)
 
 * Yocto setup on Raspberry Pi
-* GPIO Driver development
+* GPIO Driver integration
+* MQTT setup and application code
 
 Nihal Thirunakarasu (Email : nith7308@colorado.edu)
 
 * OpenCV setup and application code
-* MQTT setup and application code
+* Socket client for image and video transfer.
 
 ## Schedule Page
 
