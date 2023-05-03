@@ -2,7 +2,7 @@
 This page provide's an overview of Maanas Makam Dileep Kumar's contribution to the AESD Final Project - MotionSense.
 
 # Video Outline
-The demo video can be found here.
+The demo video can be found [here](https://youtu.be/_bEbf-pPmsI).
 
 The video demonstrates:
 * Project Overview
