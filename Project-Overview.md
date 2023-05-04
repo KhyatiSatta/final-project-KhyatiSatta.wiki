@@ -18,6 +18,11 @@ As part of the final project requirement, we are designing a camera-based motion
 ### Block diagram
 ![Blank diagram (4)](https://user-images.githubusercontent.com/89844896/230750059-4ae10372-7a54-469c-acc1-13707f97e7fa.png)
 
+## Student Video Demos
+1. [Khyati's Demo Video Page](https://github.com/KhyatiSatta/final-project-KhyatiSatta/wiki/Khyati's-Final-Project-Video)
+2. [Maanas' Demo Video Page](https://github.com/KhyatiSatta/final-project-KhyatiSatta/wiki/Maanas'-Final-Project-Video)
+3. [Nihal's Demo Video Page](https://github.com/KhyatiSatta/final-project-KhyatiSatta/wiki/Nihal's-Final-Project-Video)
+
 ## Target Build System
 We plan to use Yocto as our target build system.
 
