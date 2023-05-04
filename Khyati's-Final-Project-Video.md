@@ -1,8 +1,8 @@
 # Overview
-This page provide's an overview of Khyati Satta's contribution to the AESD Final Project - MotionSense.
+This page provides an overview of Khyati Satta's contribution to the AESD Final Project - MotionSense.
 
 # Video Outline
-The demo video can be found [here](https://youtu.be/_bEbf-pPmsI).
+The demo video can be found [here](https://drive.google.com/file/d/1nKYxTmn6GkPBiavYIsnyP9hUorGl6Viu/view?usp=sharing).
 
 The video demonstrates:
 * Project Overview
@@ -23,5 +23,4 @@ The lessons learned from this project are:
 * Learnt about creating and editing recipes.
 * Learnt about the V4L2 library 
 * Learnt about the GStreamer pipeline
-* Eventually, the camera driver that I developed was not used in the project since GStreamer does it for us. I learned to research the utility better (in this case GStreamer) to save efforts in developing the same thing twice.
-
+* Working on a project in a team
