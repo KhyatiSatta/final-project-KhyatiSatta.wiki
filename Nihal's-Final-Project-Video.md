@@ -2,7 +2,7 @@
 This page provide's an overview of Nihal Thirunakarasu's contribution to the AESD Final Project - MotionSense.
 
 # Video Outline
-The demo video can be found [here](https://youtu.be/_bEbf-pPmsI).
+The demo video can be found [here](https://youtu.be/qDtsuhCzHVE).
 
 The video demonstrates:
 * Project Overview
